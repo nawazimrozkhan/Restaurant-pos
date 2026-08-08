@@ -1,5 +1,9 @@
 "use client";
 
+// Auth-gated, live-data page — never statically prerender it at build
+// time (would run without request context / real env values).
+export const dynamic = "force-dynamic";
+
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
