@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: #F1F0EC;
+  color: #221D1A;
+}
+
+/* Signature element: the perforated tear-edge on order tickets and KOT cards,
+   evoking a printed thermal receipt. Used sparingly — one edge, one place. */
+.ticket-tear {
+  background-image: repeating-linear-gradient(
+    90deg,
+    #DEDBD2 0,
+    #DEDBD2 6px,
+    transparent 6px,
+    transparent 12px
+  );
+  height: 1px;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
